@@ -1,0 +1,48 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #D9FAFA;
+}
+
+ul{
+    list-style: none;
+    margin: 20px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+a{
+    text-decoration: none;
+}
+
+a:link, a:visited{
+    color: black;
+}
+
+a:hover{
+    color: #DA4545;
+}
+
+h1, p, table th, table td{
+    text-align: center;
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+table{
+    margin: auto;
+    border-collapse: collapse;
+}
+
+table th, table td{
+    border: 1px solid black;
+    padding: 10px;
+    background-color: white;
+}
