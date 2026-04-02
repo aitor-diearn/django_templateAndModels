@@ -4,7 +4,7 @@ This project shows you different information about a company with departments an
 
 All the company information are in DB, using the Django models to create the tables.
 
-Adding to that, all the HTML pages are done using Jinja template-engine.
+In addition, all the HTML pages are done using Jinja template-engine.
 
 The project has 2 main functions:
 <ul>
